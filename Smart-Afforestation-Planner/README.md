@@ -10,9 +10,8 @@ The **Smart Afforestation Planner** addresses this problem by combining geospati
 
 This project was developed as a final-year engineering project by:
 
-- **Aryapratap M. Nayak**
 - **Sanjit S. Bhagat**
-
+- **Aryapratap M. Nayak**
 ---
 
 ## ✨ Features
@@ -233,9 +232,9 @@ Displays previously analyzed locations, allowing users to revisit and compare pa
 
 ## 👨‍💻 Authors
 
-**Aryapratap M. Nayak**
-
 **Sanjit S. Bhagat**
+
+**Aryapratap M. Nayak**
 
 Final Year Engineering Project
 
